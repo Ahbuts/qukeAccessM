@@ -1,0 +1,6 @@
+{
+  "name": "QuickAccess DB",
+  "description": "A mobile-responsive database management system inspired by Microsoft Access, featuring tables, queries, form designers, and macro support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
